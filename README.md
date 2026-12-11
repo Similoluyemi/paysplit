@@ -3,7 +3,7 @@
 PaySplit automatically splits an incoming salary into savings wallets and transfers to other people, based on rules the user sets. This repository is the **web UI**, built against the provided PaySplit API (OpenAPI at `/docs`).
 
 - **Live URL:** https://paysplit-gilt.vercel.app
-- **Demo video:** _add link_
+- **Demo video:** https://youtu.be/MkUA2P-cGsQ?si=NZDH3zp26zYoxzv7
 - **API:** `https://paysplit-be-dev-14573850302.europe-west1.run.app/api/v1`
 
 ## Run it locally
